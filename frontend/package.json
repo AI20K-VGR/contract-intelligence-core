@@ -23,7 +23,7 @@
     "pdfjs-dist": "^6.3.289",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.8",
     "tailwindcss": "^4.3.3"
   },
   "devDependencies": {
